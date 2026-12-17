@@ -29,8 +29,14 @@ I’m currently learning programming languages such as **C++ and Python**, and I
 **Frameworks & Databases**<br/>
 <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,supabase,postgres" alt="FastAPI, Next.js, React, Tailwind CSS, Supabase, PostgreSQL"/>
 
-**AI**<br/>
-`Google Gemini` `Vercel AI SDK` `MCP`
+**AI Tools**<br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Claude_Code-1F1E1D?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code"/>
+
+**Building with AI**<br/>
+`Gemini API` `Vercel AI SDK` `MCP`
 
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel"/>
