@@ -21,7 +21,7 @@
 
 ## 👋 About me
 
-Hi, I’m **Sai Prasad Dash**, a student at **IIT (BHU) Varanasi**, class of **2030**. I build web apps that use AI for everyday problems, like keeping track of receipts or finding the cheapest way across a city. Most of my learning comes from building projects and putting them online.
+Hi, I’m **Sai Prasad Dash**, a student at **IIT (BHU) Varanasi**, class of **2030**. I build web apps for everyday problems. Most of my learning comes from building projects and learning about they work and also working with AI.
 
 I’m currently learning programming languages such as **C++ and Python**, and I sharpen my problem-solving through **competitive programming** and **LeetCode**. I’m always eager to learn more about **AI and machine learning**, and about how apps and websites work behind the scenes.
 
@@ -54,7 +54,7 @@ A budget-first travel planner for 31 Indian cities that compares metro, bus, aut
 | **Languages** | <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css" height="32" alt="C++, Python, TypeScript, JavaScript, HTML, CSS"/> |
 | **Web & data** | <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,supabase,postgres" height="32" alt="FastAPI, Next.js, React, Tailwind CSS, Supabase, PostgreSQL"/> |
 | **Dev tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" height="32" alt="Git, GitHub, VS Code, Vercel"/> |
-| **AI tools** | ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-1F1E1D?logo=claude&logoColor=D97757) |
+| **AI tools** | ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-1F1E1D?logo=claude&logoColor=D97757) |[ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white) !
 | **Building with AI** | `Gemini API` `Vercel AI SDK` `MCP` |
 
 ---
@@ -66,10 +66,9 @@ Team events I took part in as a teammate.
 | Event | Result | Highlight |
 |---|---|---|
 | 🔐 dark0de Cybersecurity, COPS IIT (BHU) | 🥈 **Runner-Up** | Digital investigation and security challenges |
-| ⚡ NodeQuest, IEEE SB IIT (BHU) | **9th Rank (Top 10)** | Rapid MVP development |
 | 🇮🇳 Smart India Hackathon | **Qualified for internal hackathon stage** | National innovation challenge |
-| 🛺 Rack It Up 2026 | **Participant, Team SuperNova** | Built SmartJourney AI in a 48-hour online hackathon |
-
+| 🛺 Rack It Up 2026 | **Participant and Tam Leader, Team SuperNova** | Built SmartJourney AI in a 48-hour online hackathon |
+| ⚡ NodeQuest, IEEE SB IIT (BHU) | **9th Rank (Top 10)** | Rapid MVP development |
 ---
 
 ## 📊 GitHub stats
@@ -94,6 +93,6 @@ while curious:
     ship()
 ```
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting. Keep learning. Keep building. Keep shipping."/>
+<img src="./assets/footer.svg" width="100%" alt=" Keep learning. Keep building. Keep shipping."/>
 
 </div>
