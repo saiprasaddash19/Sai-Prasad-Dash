@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="216" viewBox="0 0 440 216" role="img" aria-label="Budget Buddy: Snap a bill and AI reads the date, shop, total, tax and category. Tracks budgets, monthly bills and savings goals, with a chatbot for your money.">
+<style>
+.card{animation:up .7s 0.0s ease-out both}
+.edge{animation:edge .9s 0.30s ease-out both;transform-origin:0 20px}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes edge{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+</style>
+<defs><linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs>
+<g class="card" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x=".5" y=".5" width="439" height="215" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect class="edge" x=".5" y="20" width="3" height="176" rx="1.5" fill="url(#e)"/>
+<path d="M366 22h40v54l-5-4-5 4-5-4-5 4-5-4-5 4-5-4-5 4z" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<path d="M374 34h24M374 43h16M374 52h24M374 61h10" stroke="#59636e" stroke-width="2" stroke-linecap="round"/>
+<path d="M360 30h52" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 38;0 0" dur="4s" repeatCount="indefinite"/></path>
+<text x="24" y="46" font-size="20" font-weight="700" fill="#1f2328">Budget Buddy</text>
+<text x="24" y="80" font-size="13" fill="#59636e">Snap a bill and AI reads the date, shop, total, tax</text><text x="24" y="99" font-size="13" fill="#59636e">and category. Tracks budgets, monthly bills and</text><text x="24" y="118" font-size="13" fill="#59636e">savings goals, with a chatbot for your money.</text>
+<rect x="24" y="138" width="56" height="22" rx="11" fill="#eff2f5"/><text x="52.0" y="153" text-anchor="middle" font-size="11.5" fill="#59636e">Python</text><rect x="86" y="138" width="62" height="22" rx="11" fill="#eff2f5"/><text x="117.0" y="153" text-anchor="middle" font-size="11.5" fill="#59636e">FastAPI</text><rect x="154" y="138" width="81" height="22" rx="11" fill="#eff2f5"/><text x="194.5" y="153" text-anchor="middle" font-size="11.5" fill="#59636e">Gemini API</text><rect x="241" y="138" width="68" height="22" rx="11" fill="#eff2f5"/><text x="275.0" y="153" text-anchor="middle" font-size="11.5" fill="#59636e">Supabase</text><rect x="315" y="138" width="81" height="22" rx="11" fill="#eff2f5"/><text x="355.5" y="153" text-anchor="middle" font-size="11.5" fill="#59636e">JavaScript</text>
+<circle cx="29" cy="180" r="4" fill="#1a7f37"/><circle cx="29" cy="180" r="4" fill="none" stroke="#1a7f37" stroke-width="1.5"><animate attributeName="r" values="4;10" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="42" y="184" font-size="12.5" font-weight="600" fill="#1a7f37">Live demo available</text>
+<text x="24" y="203" font-size="11" fill="#59636e">AI expense tracker</text>
+</g>
+</svg>
