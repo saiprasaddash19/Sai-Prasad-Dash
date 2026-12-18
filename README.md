@@ -1,13 +1,19 @@
 <div align="center">
 
-# Sai Prasad Dash
-
-**AI app builder · Python & TypeScript · Hackathon teammate**
-
-B.Tech @ IIT (BHU) Varanasi · Class of 2030
+<img src="./assets/header.svg" width="100%" alt="Sai Prasad Dash. AI app builder, Python and TypeScript developer, hackathon teammate."/>
 
 <a href="https://github.com/saiprasaddash19"><img src="https://img.shields.io/badge/GitHub-saiprasaddash19-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/sai-prasad-dash-b5152b42a/"><img src="https://img.shields.io/badge/LinkedIn-Sai_Prasad_Dash-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://budget-buddy-two-tau.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Budget_Buddy-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Budget Buddy live demo"/></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/IIT_(BHU)-Class_of_2030-6366f1?style=flat-square" alt="IIT (BHU) Class of 2030"/>
+<img src="https://img.shields.io/badge/dark0de-Runner--Up-f59e0b?style=flat-square" alt="dark0de Runner-Up"/>
+<img src="https://img.shields.io/badge/NodeQuest-Top_10-10b981?style=flat-square" alt="NodeQuest Top 10"/>
+<img src="https://img.shields.io/badge/Open_to-Hackathons_%26_Collabs-ec4899?style=flat-square" alt="Open to hackathons and collaborations"/>
+
+<img src="./assets/marquee.svg" width="100%" alt="Tech stack: Python, TypeScript, C++, JavaScript, FastAPI, Next.js, React, Tailwind CSS, Supabase, PostgreSQL, Gemini API, MCP, Git, Vercel"/>
 
 </div>
 
@@ -88,6 +94,6 @@ while curious:
     ship()
 ```
 
-<sub>Thanks for visiting. Keep learning. Keep building. Keep shipping.</sub>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting. Keep learning. Keep building. Keep shipping."/>
 
 </div>
