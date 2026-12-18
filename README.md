@@ -8,10 +8,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/IIT_(BHU)-Class_of_2030-6366f1?style=flat-square" alt="IIT (BHU) Class of 2030"/>
-<img src="https://img.shields.io/badge/dark0de-Runner--Up-f59e0b?style=flat-square" alt="dark0de Runner-Up"/>
+<picture><img src="https://img.shields.io/badge/IIT_(BHU)-Class_of_2030-6366f1?style=flat-square" alt="IIT (BHU) Class of 2030"/></picture>
 <picture><img src="https://img.shields.io/badge/Learning-DSA-10b981?style=flat-square" alt="Learning DSA"/></picture>
-<img src="https://img.shields.io/badge/Open_to-Hackathons_%26_Collabs-ec4899?style=flat-square" alt="Open to hackathons and collaborations"/>
+<picture><img src="https://img.shields.io/badge/Open_to-Hackathons_%26_Collabs-ec4899?style=flat-square" alt="Open to hackathons and collaborations"/></picture>
 
 <img src="./assets/marquee.svg" width="100%" alt="Tech stack: Python, TypeScript, C++, JavaScript, FastAPI, Next.js, React, Tailwind CSS, Supabase, PostgreSQL, Gemini API, MCP, Git, Vercel"/>
 
@@ -54,7 +53,7 @@ A budget-first travel planner for 31 Indian cities that compares metro, bus, aut
 | **Languages** | <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css" height="32" alt="C++, Python, TypeScript, JavaScript, HTML, CSS"/> |
 | **Web & data** | <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,supabase,postgres" height="32" alt="FastAPI, Next.js, React, Tailwind CSS, Supabase, PostgreSQL"/> |
 | **Dev tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" height="32" alt="Git, GitHub, VS Code, Vercel"/> |
-| **AI tools** | ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-1F1E1D?logo=claude&logoColor=D97757) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white) |
+| **AI tools** | <picture><img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white" alt="Claude"/></picture> <picture><img src="https://img.shields.io/badge/Claude_Code-1F1E1D?logo=claude&logoColor=D97757" alt="Claude Code"/></picture> <picture><img src="https://img.shields.io/badge/ChatGPT-10A37F" alt="ChatGPT"/></picture> <picture><img src="https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white" alt="Gemini"/></picture> |
 | **Building with AI** | `Gemini API` `Vercel AI SDK` `MCP` |
 
 ---
